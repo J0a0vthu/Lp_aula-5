@@ -1,0 +1,16 @@
+#include <stdio.h>
+    int main() {
+        printf("Insira seu capital \n");
+        float c;
+        scanf("%f", &c);
+        printf("insira o valor do juros \n");
+        float i; 
+        scanf("%f", &i);
+        float t;
+        printf("insira o valor do tempo \n");
+        scanf("%f", &t);
+        i = i/100;
+        float M = c * (1 + i * t);
+        printf("Montante: %f", M);
+        return 0;
+    }   

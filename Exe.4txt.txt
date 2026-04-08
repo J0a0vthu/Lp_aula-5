@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+int main() {
+    float C, i, total;
+    int t;
+
+    // Entrada de dados
+    printf("Capital: ");
+    scanf("%f", &C);
+
+    printf("Taxa de juros (%%): ");
+    scanf("%f", &i);
+
+    printf("Tempo: ");
+    scanf("%d", &t);
+
+    total = C;
+
+    // Cálculo mês a mês
+    for (int mes = 1; mes <= t; mes++) {
+        total = total * (1 + i / 100);
+        printf("Mes %d - Total: %f\n", mes, total);
+    }
+
+    return 0;
+}

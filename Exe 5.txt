@@ -1,0 +1,45 @@
+#include <stdio.h>
+
+int main() {
+    double C, i, total;
+    int t;
+    char modo;
+
+    printf("Capital: ");
+    scanf("%lf", &C);
+
+    printf("Taxa de juros (%%): ");
+    scanf("%lf", &i);
+
+    printf("Tempo: ");
+    scanf("%d", &t);
+
+    printf("Modo (S - Secar / E - Enxaguar): ");
+    scanf(" %c", &modo);
+
+    total = C;
+
+    for (int mes = 1; mes <= t; mes++) {
+
+        switch(modo) {
+            case 'S':
+            case 's':
+                total = total * (1 + i / 100);
+                break;
+
+            case 'E':
+            case 'e':
+                // não altera o valor
+                total = total;
+                break;
+
+            default:
+                printf("Modo invalido\n");
+                return 1;
+        }
+
+        printf("Mes %d - Total: %.6lf\n", mes, total);
+    }
+
+    return 0;
+}

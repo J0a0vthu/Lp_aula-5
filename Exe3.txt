@@ -1,0 +1,13 @@
+#include <stdio.h> 
+#include<math.h>
+    int main() {
+        printf("Insira o valor de x \n");
+        float x;
+        scanf("%f", &x);
+        printf("insira o valor de y \n");
+        float y; 
+        scanf("%f", &y);
+        float r = pow(x,y);
+        printf("resultado: %f", r);
+        return 0;
+    }   
